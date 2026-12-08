@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+**/__pycache__/
+backend/.pytest_cache/
+*.pyc
+*.bak
+*.log
+
+# 原始数据（体积较大，不随仓库提交；模型与结果随仓库提交）
+backend/data/raw/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+
+# 环境与系统
+.env
+.DS_Store
